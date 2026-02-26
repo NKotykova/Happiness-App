@@ -1,0 +1,30 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                  Score   R-squared:                       0.784
+Model:                            OLS   Adj. R-squared:                  0.779
+Method:                 Least Squares   F-statistic:                     202.5
+Date:                Wed, 25 Feb 2026   Prob (F-statistic):          3.24e-103
+Time:                        16:34:05   Log-Likelihood:                -237.33
+No. Observations:                 312   AIC:                             488.7
+Df Residuals:                     305   BIC:                             514.9
+Df Model:                           6                                         
+Covariance Type:                  HC3                                         
+================================================================================================
+                                   coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------------------------
+const                            1.8563      0.151     12.259      0.000       1.560       2.153
+GDP per capita                   0.9395      0.173      5.425      0.000       0.600       1.279
+Social support                   1.0582      0.161      6.585      0.000       0.743       1.373
+Healthy life expectancy          0.9393      0.234      4.019      0.000       0.481       1.397
+Freedom to make life choices     1.4093      0.216      6.523      0.000       0.986       1.833
+Generosity                       0.5315      0.421      1.262      0.207      -0.294       1.357
+Perceptions of corruption        0.8473      0.498      1.702      0.089      -0.128       1.823
+==============================================================================
+Omnibus:                       14.060   Durbin-Watson:                   1.140
+Prob(Omnibus):                  0.001   Jarque-Bera (JB):               14.818
+Skew:                          -0.482   Prob(JB):                     0.000606
+Kurtosis:                       3.457   Cond. No.                         28.3
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC3)
